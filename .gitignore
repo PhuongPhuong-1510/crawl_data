@@ -1,0 +1,16 @@
+# Các thư mục thư viện cực nặng (Không được đẩy lên)
+.venv/
+node_modules/
+temp/
+
+# Model AI nặng ~2GB (GitHub sẽ chặn nếu đẩy lên)
+models/
+
+# Các file rác phát sinh khi chạy code
+__pycache__/
+embeddings_cache.npy
+embeddings_meta.json
+pricehawk_v4.json
+
+# File log hoặc môi trường cá nhân
+.env
